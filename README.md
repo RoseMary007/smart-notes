@@ -1,16 +1,27 @@
-# React + Vite
+# 📝 Smart Notes App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple yet powerful **React-based Notes Application** built using **JavaScript**.
+Smart Notes lets you **add**, **delete**, **pin**, and **search** notes — all stored locally using `localStorage`.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+* ✍️ **Add Notes** – Quickly jot down thoughts or tasks.
+* ❌ **Delete Notes** – Remove notes you no longer need.
+* 📌 **Pin Notes** – Keep important notes at the top.
+* 🔍 **Search Notes** – Instantly find what you’ve written (case-insensitive).
+* 💾 **Auto Save** – Notes persist even after reloading (via `localStorage`).
+* 🌗 **Clean UI** – Minimal, responsive, and beginner-friendly design.
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+---
 
-## Expanding the ESLint configuration
+## 🧰 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **React (JavaScript)**
+* **CSS3**
+* **HTML5**
+* **LocalStorage API**
+
+---
+
