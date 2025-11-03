@@ -1,0 +1,96 @@
+body {
+  background-color: #f3f4f6;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.app {
+  max-width: 700px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.search {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 20px;
+}
+
+.notes-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.note {
+  background: #f9fafb;
+  border-left: 4px solid #007bff;
+  padding: 10px;
+  border-radius: 6px;
+  position: relative;
+}
+
+.note.pinned {
+  border-left-color: gold;
+}
+
+.note-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.actions button:hover {
+  transform: scale(1.2);
+}
+
+mark {
+  background-color: yellow;
+  padding: 0 2px;
+}
+
+.empty {
+  text-align: center;
+  color: #666;
+}
